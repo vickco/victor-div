@@ -1,0 +1,23 @@
+body{
+    margin: 0;
+    padding: 15px;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items:center ;
+    background-color: blue;
+}
+.logo{
+    font-size: 40px;
+    font-weight: 900;
+    background-color:red
+}
+
+.nav-list ul{
+    display: flex;
+    list-style:none ;
+    gap: 20px;
+    background-color: brown;
+
+}
